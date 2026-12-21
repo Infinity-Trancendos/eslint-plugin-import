@@ -92,7 +92,7 @@
     "eslint-plugin-import": "2.x",
     "find-babel-config": "=1.2.0",
     "fs-copy-file-sync": "^1.1.1",
-    "glob": "^7.2.3",
+    "glob": "^15.0.9",
     "in-publish": "^2.0.1",
     "jackspeak": "=2.1.1",
     "jsonc-parser": "=3.2.0",
